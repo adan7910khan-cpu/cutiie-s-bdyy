@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 18th Birthday Bitvhh 💜</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Poppins,sans-serif;background:linear-gradient(135deg,#2a0845,#6441a5);color:white;overflow-x:hidden}
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:40px;text-align:center}
+h1,h2{font-family:Caveat,cursive}
+h1{font-size:4.5rem} h2{font-size:3rem;margin-bottom:20px}
+.scrap{background:rgba(255,255,255,.12);padding:25px;border-radius:20px;max-width:850px;backdrop-filter:blur(8px)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;width:100%;max-width:1000px}
+.photo{background:#fff;color:#333;padding:10px;border-radius:10px;transform:rotate(-2deg)}
+.photo img{width:100%;height:220px;object-fit:cover;background:#ddd}
+#music{position:fixed;top:10px;left:10px;z-index:999}
+#secretBtn{position:fixed;top:15px;right:15px;font-size:28px;cursor:pointer;z-index:999}
+#secretBox{display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);justify-content:center;align-items:center;padding:20px;z-index:1000}
+#secretContent{background:white;color:#222;padding:25px;border-radius:20px;max-width:700px}
+.heart{position:fixed;bottom:-50px;font-size:24px;animation:float 8s linear forwards}
+@keyframes float{to{transform:translateY(-120vh)}}
+</style>
+</head>
+<body>
+
+<audio id="music" controls autoplay loop>
+<source src="Sweet_Orange_Music_-_Lets_Play_a_Game.mp3" type="audio/mpeg">
+</audio>
+
+<div id="secretBtn">⭐</div>
+
+<section>
+<h1>HAPPY 18TH BIRTHDAY BITVHH 🎉💜</h1>
+<p>18 years of being iconic. 18 years of causing problems. And somehow still my favorite human.</p>
+</section>
+
+<section>
+<div class="scrap">
+<h2>Certified Menace Since Birth 😂</h2>
+<p>✔ Being dramatic<br>✔ Laughing at the wrong time<br>✔ Making questionable decisions<br>✔ Being my best friend</p>
+</div>
+</section>
+
+<section>
+<h2>The Evidence Folder 📸</h2>
+<div class="gallery">
+<div class="photo"><img src="photo1.jpg"><p>Memory #1</p></div>
+<div class="photo"><img src="photo2.jpg"><p>Memory #2</p></div>
+<div class="photo"><img src="photo3.jpg"><p>Memory #3</p></div>
+<div class="photo"><img src="photo4.jpg"><p>Memory #4</p></div>
+<div class="photo"><img src="photo5.jpg"><p>Memory #5</p></div>
+<div class="photo"><img src="photo6.jpg"><p>Memory #6</p></div>
+<div class="photo"><img src="photo7.jpg"><p>Memory #7</p></div>
+</div>
+</section>
+
+<section>
+<div class="scrap">
+<h2>Things Only We Understand 🤡</h2>
+<p>That one joke... That one incident... That one day... That one person...</p>
+</div>
+</section>
+
+<section>
+<div class="scrap">
+<h2>Okay Fine, Time To Be Serious 🥹</h2>
+<p>We've grown up together. Through every phase, every problem, every laugh and every dumb decision. Somehow we're still here.</p>
+</div>
+</section>
+
+<section>
+<div class="scrap">
+<h2>Happy 18th Birthday, Zara 🎂💜</h2>
+<p>Thank you for every memory. Thank you for staying. Here's to many more years of chaos.<br><br><b>— Your Crime Partner 💜</b></p>
+</div>
+</section>
+
+<div id="secretBox">
+<div id="secretContent">
+<h2>Secret Message 💜</h2>
+<p>Hey Bitvhh, if you've found this, congratulations, you're nosy. No matter where life takes us, you'll always be one of the most important people in my story.<br><br>Happy 18th Birthday.<br><br><b>Your Crime Partner 💜</b></p>
+<button onclick="document.getElementById('secretBox').style.display='none'">Close</button>
+</div>
+</div>
+
+<script>
+document.getElementById('secretBtn').onclick=()=>document.getElementById('secretBox').style.display='flex';
+setInterval(()=>{
+ let e=document.createElement('div');
+ e.className='heart';
+ e.innerHTML=Math.random()>0.5?'💜':'✨';
+ e.style.left=Math.random()*100+'vw';
+ document.body.appendChild(e);
+ setTimeout(()=>e.remove(),8000);
+},500);
+</script>
+</body>
+</html>
